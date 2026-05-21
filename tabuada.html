@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabuada</title>
+    <style>
+        body{
+            display: flex;
+        }
+        #container{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            background-color: antiquewhite;
+            height: auto;
+            width: auto;
+            border: 1px solid black; 
+            padding: 2px;
+        }
+        #tabuadas{
+            display: flex;            
+            color: #fff;
+            flex-direction: row;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .style{
+            background-color: #0000ffe8;
+            border: 1px solid black;
+            padding: 10px;
+        }
+        img{
+            margin-top: 10px;
+            height: 300px;
+            width: 150px;
+        }
+    </style>
+</head>
+<body>
+    <div id="container">
+    <h1>Tabuadas</h1>
+    <p>Seja bem vindo na <strong>atividade da tabuada!</strong></p>
+    <div id="tabuadas">
+    <div id="tabuadaUm" class="style"></div>
+    <div id="tabuadaDois" class="style"></div>
+    <div id="tabuadaTres" class="style"></div>
+    <div id="tabuadaQuatro" class="style"></div>    
+        
+    </div>
+    <img src="https://i.pinimg.com/736x/b2/8f/23/b28f233fa76d202cd786d943439ae5a7.jpg" alt="">
+    </div>
+    
+    <script>
+        for (let n=1; n<=10; n++){//define o primeiro parametro, e o limite, depois define o a soma ++//
+        parametro = 1 
+        document.getElementById("tabuadaUm").innerHTML += // += adicionar ao que já tem //
+        parametro +  "x" + n + "=" + (parametro*n) +"<br>"
+    }
+    for (let n=1; n<=10; n++){//define o primeiro parametro, e o limite, depois define o a soma ++//
+        parametro = 2 
+        document.getElementById("tabuadaDois").innerHTML += // += adicionar ao que já tem //
+        parametro + "x" + n + "=" + (parametro*n) +"<br>"
+    }
+    for (let n=1; n<=10; n++){//define o primeiro parametro, e o limite, depois define o a soma ++//
+        parametro = 3 
+        document.getElementById("tabuadaTres").innerHTML += // += adicionar ao que já tem //
+        parametro + "x" + n + "=" + (parametro*n) +"<br>"
+    }
+    for (let n=1; n<=10; n++){//define o primeiro parametro, e o limite, depois define o a soma ++//
+        parametro = 4
+        document.getElementById("tabuadaQuatro").innerHTML += // += adicionar ao que já tem //
+        parametro + "x" + n + "=" + (parametro*n) +"<br>"
+    }
+    </script>
+</body>
+</html>

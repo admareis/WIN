@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Tabuadas</title>
+    <style>
+
+        *{
+
+            margin: 0;
+        }
+        tr {
+            background-color: blue;
+            color: white;
+        }
+ main{
+
+border: 1px solid black;
+background-color: blanchedalmond;
+width: 300px;
+ }
+
+ img {
+
+
+  display: block;
+  margin: auto;
+ }
+
+ h1 , p{
+
+text-align: center;
+
+ }
+
+ table{
+
+    border: 1px solid black;
+ }
+
+ td{
+
+border: 1px solid black;
+
+
+ }
+
+    </style>
+</head>
+<body>
+
+    <Main>
+    <h1>Tabuadas</h1>
+    <p>seja bem vindo na <strong>atividade de tabuada</strong></p>
+    
+    <table>
+
+        <tr>
+            <td id="tab1"></td>
+            <td id="tab2"></td>
+            <td id="tab3"></td>
+            <td id="tab4"></td>
+        </tr>
+
+    </table>
+
+    <script>
+
+        for (let i = 1; i <=10; i++) {
+
+            document.getElementById("tab1").innerHTML +=
+            "1 x " + i + " = " + (1 * i) + "<br>"
+
+            document.getElementById("tab2").innerHTML +=
+            "2 x " + i + " = " + (2 * i) + "<br>"
+
+            document.getElementById("tab3").innerHTML +=
+            "3 x " + i + " = " + (3 * i) + "<br>"
+
+            document.getElementById("tab4").innerHTML +=
+            "4 x " + i + " = " + (4 * i) + "<br>"
+
+        }
+
+    </script>
+<br>
+<img src="https://i.pinimg.com/564x/3b/c3/ea/3bc3ea2918b649ea3f970c8aa88a2ebf.jpg" alt="tabuada" width="80px" height="160px">
+</Main>
+</body>
+</html>
